@@ -1,0 +1,287 @@
+{
+  "heading": "Odd One Out",
+  "topics": [
+    {
+      "heading": "Odd One Out",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": "Which is the odd one out of the following figures?<br><img width='60%' src='./assests/images/1.png'>",
+    "options": [
+      {"text": "Square"},
+      {"text": "Cloud"},
+      {"text": "Triangle"},
+      {"text": "Circle"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": "Which is the odd one out of the following figures?<br><img width='90%' src='./assests/images/2.png'>",
+    "options": [
+      {"text": "April"},
+      {"text": "February"},
+      {"text": "June"},
+      {"text": "August"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": "Which is the odd one out of the following figures?<br><img width='60%' src='./assests/images/3.png'>",
+    "options": [
+      {"text": "Red"},
+      {"text": "Orange"},
+      {"text": "Pink"},
+      {"text": "Green"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": "Which is the odd one out of the following figures?<br><img width='60%' src='./assests/images/4.png'>",
+    "options": [
+      {"text": "3"},
+      {"text": "6"},
+      {"text": "9"},
+      {"text": "11"}
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 5,
+    "question": "Which is the odd one out of the following figures?<br><img width='60%' src='./assests/images/5.png'>",
+    "options": [
+      {"text": "Pen"},
+      {"text": "Pencil"},
+      {"text": "Scale"},
+      {"text": "Bag"}
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 6,
+    "question": "Which is the odd one out of the following figures?<br><img width='60%' src='./assests/images/6.png'>",
+    "options": [
+      {"text": "Dog"},
+      {"text": "Cat"},
+      {"text": "Cow"},
+      {"text": "Crow"}
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 7,
+    "question": "Which is the odd one out of the following figures?<br><img width='80%' src='./assests/images/7.png'>",
+    "options": [
+      {"text": "Bus"},
+      {"text": "Train"},
+      {"text": "Boat"},
+      {"text": "Car"}
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 8,
+    "question": "Which is the odd one out of the following figures?<br><img width='70%' src='./assests/images/8.png'>",
+    "options": [
+      {"text": "Apple"},
+      {"text": "Orange"},
+      {"text": "Tomato"},
+      {"text": "Potato"}
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 9,
+    "question": "Which is the odd one out of the following figures?<br><img width='60%' src='./assests/images/9.png'>",
+    "options": [
+      {"text": "Golf"},
+      {"text": "Cricket"},
+      {"text": "Chess"},
+      {"text": "Surfing"}
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 10,
+    "question": "Which is the odd one out of the following figures?<br><img width='60%' src='./assests/images/10.png'>",
+    "options": [
+      {"text": "Milk"},
+      {"text": "Bread"},
+      {"text": "Water"},
+      {"text": "Juice"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 11,
+    "question": "Which is the odd one out of the following figures?<br><img width='60%' src='./assests/images/11.png'>",
+    "options": [
+      {"text": "Mango"},
+      {"text": "Lily"},
+      {"text": "Jasmine"},
+      {"text": "Rose"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 12,
+    "question": "Which is the odd one out of the following figures?<br><img width='60%' src='./assests/images/12.png'>",
+    "options": [
+      {"text": "Tiger"},
+      {"text": "Crocodile"},
+      {"text": "Leopard"},
+      {"text": "Lion"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 13,
+    "question": "State whether the statement is true or false.<br> 18 is the odd one out of the following numbers.<br><img width='60%' src='./assests/images/13.png'>",
+    "options": [
+      {"text": "True"},
+      {"text": "False"},
+      {"text": "Both"},
+      {"text": "Cannot say"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 14,
+    "question": "Which is the odd one out of the following figures?<br><img width='60%' src='./assests/images/14.png'>",
+    "options": [
+      {"text": "Paraglider"},
+      {"text": "Helicopter"},
+      {"text": "Aeroplane"},
+      {"text": "Hot-air balloon"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 15,
+    "question": "Which is the odd one out of these four?<br> DEF, GHI, JKL, JKM",
+    "options": [
+      {"text": "DEF"},
+      {"text": "GHI"},
+      {"text": "JKL"},
+      {"text": "JKM"}
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 16,
+    "question": "Who is right?<br> Matt says that the crow is odd because it is black in colour.<br> Diana says that ostriches are odd because it is a flightless bird.<br><img width='60%' src='./assests/images/15.png'>",
+    "options": [
+      {"text": "Matt"},
+      {"text": "Diana"},
+      {"text": "Both are correct"},
+      {"text": "Neither is correct"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 17,
+    "question": "Who is right?<br> Ben says that the chair is odd because it is used for seating.<br> Ava says that the bag is odd.<br><img width='60%' src='./assests/images/16.png'>",
+    "options": [
+      {"text": "Ben"},
+      {"text": "Ava"},
+      {"text": "Both are correct"},
+      {"text": "Neither is correct"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 18,
+    "question": "Which is the odd one out of the following words?<br> Winter, Summer, Rainy, Morning",
+    "options": [
+      {"text": "Winter"},
+      {"text": "Rainy season"},
+      {"text": "Summer season"},
+      {"text": "Morning"}
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 19,
+    "question": "Which is the odd one out of the following figures?<br><img width='60%' src='./assests/images/17.png'>",
+    "options": [
+      {"text": "Gold"},
+      {"text": "Wood"},
+      {"text": "Silver"},
+      {"text": "Copper"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 20,
+    "question": "Who is right?<br> Harry says that the wool is odd because it is blue in colour.<br> Ginny says that the plastic bottle is odd because it is artificial.<br><img width='60%' src='./assests/images/18.png'>",
+    "options": [
+      {"text": "Harry"},
+      {"text": "Ginny"},
+      {"text": "Both are correct"},
+      {"text": "Neither is correct"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 21,
+    "question": "Which is the odd one out of the following figures?<br><img width='70%' src='./assests/images/19.png'>",
+    "options": [
+      {"text": "Radish"},
+      {"text": "Apple"},
+      {"text": "Potato"},
+      {"text": "Carrot"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 22,
+    "question": "Which is the odd one out of the following figures?<br><img width='70%' src='./assests/images/20.png'>",
+    "options": [
+      {"text": "Fish"},
+      {"text": "Crocodile"},
+      {"text": "Crab"},
+      {"text": "Whale"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 23,
+    "question": "Which is the odd pair out of these four pairs?",
+    "options": [
+      {"text": "Bird: Fly"},
+      {"text": "Fish: Swim"},
+      {"text": "Dog: Bark"},
+      {"text": "Car: Run"}
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 24,
+    "question": "Which is the odd one out of these four words?",
+    "options": [
+      {"text": "Happy"},
+      {"text": "Angry"},
+      {"text": "Sad"},
+      {"text": "Tall"}
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 25,
+    "question": "Which is the odd one out of the following figures?<br><img width='60%' src='./assests/images/21.png'>",
+    "options": [
+      {"text": "Sharpener"},
+      {"text": "Crayon"},
+      {"text": "Pencil"},
+      {"text": "Pen"}
+    ],
+    "answer": 0
+  }
+]
+
+      
+    }
+  ]
+}
